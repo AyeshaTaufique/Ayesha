@@ -2,11 +2,12 @@
 <!-- Declaration: HTML5 document -->
 <html lang="en">
 <head>
-    <title>Earlie Marsh - Coursework Journey</title>
+    <title>Earlie Marsh - Coursework Journey</title> <!-- Requirement: Page title -->
     <meta charset="UTF-8">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css"> <!-- Requirement: External CSS -->
     
+    <!-- Requirement: Internal CSS -->
     <style>
         .intro-text {
             font-size: 18px;
@@ -18,7 +19,7 @@
 </head>
 <body>
 
-    <!-- Navigation Bar -->
+    <!-- Requirement: Navigation bar & Internal links -->
     <div class="nav-bar">
         <a href="index.html">Home & Reflections</a>
         <a href="coursework.html">Coursework Journey</a>
@@ -26,17 +27,19 @@
     </div>
 
     <div class="container">
+        <!-- Requirement: Different size headings -->
         <h1 id="top">Coursework & Module Highlights</h1>
         <p class="intro-text">An in-depth look at the technical concepts I mastered throughout Modules 1-4.</p>
 
-        <hr>
+        <hr> <!-- Requirement: Horizontal rule -->
 
-        <!-- Image Map -->
+        <!-- Requirement: Image map -->
         <h2>Interactive Module Map</h2>
         <p style="text-align: center; font-weight: bold; color: #008080;">Click a module to jump to it.</p>
         
         <div style="text-align: center;">
-            <img src="image_4.jpg" width="800" height="240" alt="Course map: Modules 1 to 4" usemap="#modules">
+            <!-- Requirement: Images, Image map, ADA features such as alt text -->
+            <img src="image_4.jpg" width="800" height="240" alt="Course map: Modules 1 to 4" usemap="#modules" style="max-width: 100%; height: auto;">
             <map name="modules">
                 <area shape="rect" coords="20,100,195,220"  href="#module1" alt="Module 1">
                 <area shape="rect" coords="215,100,390,220" href="#module2" alt="Module 2">
@@ -47,72 +50,58 @@
 
         <hr>
 
-        <!-- ========================================== -->
         <!-- MODULE 1 -->
-        <!-- ========================================== -->
-        
         <h2 id="module1">Module 1: Internet Fundamentals</h2>
-        <p>Welcome to the foundational segment of my portfolio journey. Module 1 serves as a deep dive into the core architecture, evolution, and operational frameworks that power modern digital communication. Rather than treating the internet as an invisible utility, this module challenged me to deconstruct the internet down to its physical and logical roots. Over the course of this module, I systematically analyzed everything from the military origins of decentralized networking to the hardware pipelines that deliver data to consumer devices.</p>
+        <p>Welcome to the foundational segment of my portfolio journey. Module 1 serves as a deep dive into the core architecture, evolution, and operational frameworks that power modern digital communication.</p>
         
         <div class="img-container">
+            <!-- Requirement: Images, ADA features such as alt text -->
             <img src="image_8.jpg" alt="Module 1 Overview Diagram" class="module-img">
             <p><i>Module 1 Overview: Foundations of Global Digital Infrastructure</i></p>
         </div>
 
         <h3>The academic scope of this module was structured around three core pillars:</h3>
+        <!-- Requirement: Unordered list -->
         <ul>
-            <li><b>Network Infrastructure & Protocols:</b> Studying how the Advanced Research Projects Agency Network (ARPANET) transitioned from a crisis-resilient military project into the public civilian internet by 1995. This includes analyzing the technical differences between 32-bit IPv4 addressing and the modern 128-bit IPv6 framework, alongside the translation mechanics of the Domain Name System (DNS).</li>
-            <li><b>Digital Access & Application Mechanics:</b> Differentiating the physical components of the internet (fiber optics, coaxial cables, modems) from the application software layer known as the World Wide Web. I mapped out exactly how web browsers request, interpret, and compile remote server code into visual pages.</li>
-            <li><b>Advanced Information Retrieval:</b> Unpacking the algorithmic backend of search engines. I learned how automated spiders perpetually build a database index, and how algorithms use page ranking to guess relevancy. Moving past basic phrasing, I mastered advanced search query operators via the <a href="https://www.govinfo.gov/" target="_blank">GovInfo portal</a> and developed proactive strategies to optimize research workflow efficiency.</li>
+            <li><b>Network Infrastructure & Protocols:</b> Studying how the Advanced Research Projects Agency Network (ARPANET) transitioned from a crisis-resilient military project into the public civilian internet by 1995. This includes analyzing the technical differences between 32-bit IPv4 addressing and the modern 128-bit IPv6 framework.</li>
+            <li><b>Digital Access & Application Mechanics:</b> Differentiating the physical components of the internet from the application software layer known as the World Wide Web.</li>
+            <li><b>Advanced Information Retrieval:</b> Unpacking the algorithmic backend of search engines. I mastered advanced search query operators via the <a href="https://www.govinfo.gov/" target="_blank">GovInfo portal</a>.</li> <!-- Requirement: External links -->
         </ul>
-        <p>By mastering these digital frameworks, I have built the crucial computer literacy skills required to navigate, troubleshoot, and optimize web environments. The following subpages act as an extensive, interactive archive of my technical notes, external research applications, and collaborative peer interactions throughout this module.</p>
 
         <h3>Module 1 Artifacts & Collaboration</h3>
         <div class="img-container">
-            <!-- Quiz Image -->
             <img src="module1_quiz.jpg" alt="Screenshot of Module 1 Quiz Results" class="module-img">
             <p><i>My results from the Module 1 Assessment Quiz.</i></p>
             
-            <!-- Discussion Image -->
             <img src="module1_discussion.jpg" alt="Screenshot of Module 1 Discussion Forum" class="module-img">
             <p><i>Screenshot of my peer mentorship in the Module 1 Discussion Forum.</i></p>
         </div>
 
         <hr>
 
-        <!-- ========================================== -->
         <!-- MODULE 2 -->
-        <!-- ========================================== -->
-        
         <h2 id="module2">Module 2: Email, Cloud & File Transfer</h2>
-        <p>Welcome to the second major segment of my learning portfolio. Module 2 focuses on the transition from standalone desktop computing to networked, cloud-driven environments. During this module, I analyzed the systems that facilitate instant global collaboration, business transactions, and secure data migration. Rather than looking at email and cloud storage as basic consumer utilities, this module challenged me to investigate their underlying formats, organizational structures, and communications protocols.</p>
+        <p>Module 2 focuses on the transition from standalone desktop computing to networked, cloud-driven environments. During this module, I analyzed the systems that facilitate instant global collaboration, business transactions, and secure data migration.</p>
 
         <div class="img-container">
             <img src="image_7.jpg" alt="Cloud Computing Concepts" class="module-img">
             <p><i>An illustration of cloud storage architecture.</i></p>
         </div>
 
-        <h3>The academic scope of this module covers three primary areas:</h3>
-        <ul>
-            <li><b>Enterprise and Webmail Infrastructure:</b> Breaking down standard email formats and analyzing the clear division between free web-based services and hosted enterprise systems utilizing specialized domain suffixes (such as .gov, .edu, .mil, and .org). I also studied how to write professional business emails and the principles of being a good digital citizen.</li>
-            <li><b>Cloud Computing Paradigms:</b> Examining the realities of cloud infrastructure, tracking how remote server storage networks (like Google Drive, OneDrive, and Dropbox) eliminate local hardware dependencies. This includes investigating real-time collaborative document streaming and online productivity suites.</li>
-            <li><b>Data Transfer Protocol Layers:</b> Mapping out the precise methods used to move information across the web. I compared consumer-grade, web-based file sharing services with the technical, network-level operations of the File Transfer Protocol (FTP) using dedicated software clients like FileZilla and WinSCP.</li>
-        </ul>
-        <p>By studying these digital workflows, I have gained a solid understanding of cloud management and professional digital communication. The following subpages feature an interactive, comprehensive look at my technical notes, educational video integrations, and external learning resources.</p>
-
         <h3>The FTP Workflow</h3>
+        <!-- Requirement: Table without borders -->
         <table class="no-border-table">
             <tr>
                 <td><b>Step 1: Authentication</b></td>
-                <td>The user launches the FTP Client, inputs the server's host address, and enters secure login credentials to establish a direct connection.</td>
+                <td>The user launches the FTP Client, inputs the server's host address, and enters secure login credentials.</td>
             </tr>
             <tr>
                 <td><b>Step 2: Navigation</b></td>
-                <td>The client splits the screen, showing the local file directory on one side and the remote server's file layout on the other.</td>
+                <td>The client splits the screen, showing the local file directory on one side and the remote server on the other.</td>
             </tr>
             <tr>
                 <td><b>Step 3: Transfer Interchange</b></td>
-                <td>The user selects files and initiates an upload or download request. The client and server manage the data exchange.</td>
+                <td>The user selects files and initiates an upload or download request.</td>
             </tr>
         </table>
 
@@ -127,28 +116,17 @@
 
         <hr>
 
-        <!-- ========================================== -->
         <!-- MODULE 3 -->
-        <!-- ========================================== -->
-        
         <h2 id="module3">Module 3: Social Media & Emerging Tech</h2>
-        <p>Welcome to the third core division of my course journey portfolio. Module 3 explores the shift from basic web workflows to highly interactive, collaborative social networks, modern physical-to-digital bridge technologies, and groundbreaking computing paradigms. Throughout this module, I analyzed how modern digital communication shapes consumer behavior, explored physical computing tags, evaluated future technological shifts, and studied the ethics of digital citizenship.</p>
+        <p>Module 3 explores the shift from basic web workflows to highly interactive, collaborative social networks, modern physical-to-digital bridge technologies, and groundbreaking computing paradigms.</p>
 
         <div class="img-container">
             <img src="image_6.jpg" alt="Near Field Communication Concept" class="module-img">
             <p><i>A visual representation of NFC technology.</i></p>
         </div>
 
-        <h3>The academic structure of this final module centers on four vital pillars:</h3>
-        <ul>
-            <li><b>Collaborative Social Paradigms:</b> Categorizing digital media into distinct domains including content communities, forums, blogs, podcasts, social networks, and wikis. I analyzed ownership structures, contrasting the author-centric layout of blogs against the decentralized, crowd-modifiable architecture of wikis.</li>
-            <li><b>Mobile Data & Proximity Interactions:</b> Examining the mechanics of two-dimensional pixelated barcodes and near-field systems. I compared standard QR codes against enhanced SnapTags, and investigated the wireless frequencies of Near Field Communication (NFC) powered by magnetic induction.</li>
-            <li><b>Emerging Computing Frontiers:</b> Investigating the technological trends shaping our future society. I evaluated how fields like machine learning, facial recognition, automation, virtual/augmented reality, and CRISPR genetic editing operate, the problems they solve, and their future career impacts.</li>
-            <li><b>Information Integrity & Digital Ethics:</b> Studying the severe responsibility that comes with global publishing access. I focused on evaluating online sources, recognizing trustworthy citations, respecting intellectual property rights, and committing to responsible digital behavior.</li>
-        </ul>
-        <p>The following subpages offer an in-depth archive of my analytical lecture notes, interactive multimedia elements, and educational resource integrations.</p>
-
         <h3>Social Media Typologies</h3>
+        <!-- Requirement: Table with borders and captions -->
         <table class="bordered-table">
             <caption>Six Primary Types of Social Media Platforms</caption>
             <tr>
@@ -171,11 +149,6 @@
                 <td>Quora, StackExchange</td>
                 <td>Chronological public discussions</td>
             </tr>
-            <tr>
-                <td>Wikis</td>
-                <td>Wikipedia, WikiHow</td>
-                <td>Crowd-sourced knowledge</td>
-            </tr>
         </table>
 
         <h3>Module 3 Artifacts & Collaboration</h3>
@@ -189,10 +162,7 @@
 
         <hr>
 
-        <!-- ========================================== -->
         <!-- MODULE 4 -->
-        <!-- ========================================== -->
-        
         <h2 id="module4">Module 4: HTML & CSS</h2>
         
         <div class="img-container">
@@ -200,32 +170,18 @@
             <p><i>Hand-coding HTML in Notepad.</i></p>
         </div>
 
-        <h3>Introduction to HTML</h3>
-        <ul>
-            <li><b>Goal:</b> Understand how webpages are structured and transition from browsing the web to creating for end-users.</li>
-            <li><b>Core Skills:</b> Building a basic HTML page skeleton (head metadata vs. visible content), formatting text, creating lists, and adding links, images, and interactive elements. Understanding block-level vs. inline elements and how JavaScript and stylesheets connect to a site layout.</li>
-        </ul>
-
-        <h3>Tags, Elements, and Attributes</h3>
-        <ul>
-            <li><b>Goal:</b> Master the building blocks of HTML syntax.</li>
-            <li><b>Core Skills:</b> Distinguishing between tags (the angle-bracket markers), elements (the opening tag, content, and closing tag together), and attributes (extra properties inside opening tags, such as href or src). Recognizing and properly using self-closing (void) tags (like &lt;img&gt; or &lt;br&gt;) that do not wrap around text.</li>
-        </ul>
-
-        <h3>HTML Styles – CSS</h3>
-        <ul>
-            <li><b>Goal:</b> Learn how to control the visual design, colors, typography, and layout of HTML pages using Cascading Style Sheets (CSS).</li>
-            <li><b>Core Skills:</b> Connecting CSS to HTML and writing rules using CSS selectors. Applying colors, text styling, and understanding cascading, specificity, and inheritance. Controlling page layout and spacing through the CSS Box Model (margins, borders, padding, and element sizing).</li>
-        </ul>
-
-        <h3>Develop, Validate, and Publish</h3>
-        <ul>
-            <li><b>Goal:</b> Ensure your code follows professional web standards and get your finished website live on the internet.</li>
-            <li><b>Core Skills:</b> Checking your markup for errors using the W3C Validator. Understanding how domains, web hosting, DNS, and file uploads work to publish a site online.</li>
-        </ul>
+        <h3>Steps to Validate and Publish Code</h3>
+        <!-- Requirement: Ordered list -->
+        <ol>
+            <li>Write the HTML and CSS code in a basic text editor like Notepad.</li>
+            <li>Save the files in the same project folder using the correct extensions (.html and .css).</li>
+            <li>Run the code through the W3C Validator to check for errors.</li>
+            <li>Zip the entire folder and submit it to the assignment portal.</li>
+        </ol>
 
         <h3>HTML From Basics</h3>
         <p>Here is a great video explaining the basics of HTML that I used for this module:</p>
+        <!-- Requirement: Multimedia content & Frames -->
         <div style="text-align: center;">
             <iframe 
                 width="800" 
@@ -233,12 +189,10 @@
                 src="https://www.youtube.com/embed/UB1O30fR-EE" 
                 title="YouTube video player" 
                 style="border: none;" 
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
                 allowfullscreen>
             </iframe>
         </div>
  
-
         <h3>Module 4 Artifacts & Collaboration</h3>
         <div class="img-container">
             <img src="module4_quiz.jpg" alt="Screenshot of Module 4 Quiz Results" class="module-img">
@@ -248,13 +202,27 @@
             <p><i>Screenshot of my peer mentorship in the Module 4 Discussion Forum.</i></p>
         </div>
 
+        <hr>
+
+        <!-- Requirement: Form -->
+        <h2>Get Coursework Updates</h2>
+        <div class="contact-form">
+            <form action="#" method="POST">
+                <label for="student-email">Enter your email to receive my future coding projects:</label>
+                <input type="email" id="student-email" name="student-email" placeholder="name@example.com" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
         <p style="text-align: center; margin-top: 20px;">
-            <a href="#top">Back to Top</a>
+            <a href="#top">Back to Top</a> <!-- Requirement: Target links within the same page -->
         </p>
     </div>
 
+    <!-- Requirement: Footer -->
     <footer>
         <p>Created by Earlie Marsh for the Final Practical Assessment.</p>
+        <!-- Requirement: Email contact link with a subject line -->
         <p><a href="mailto:emarsh@stu.ctcd.edu?subject=Question%20about%20Coursework">Email Me</a></p>
     </footer>
 
