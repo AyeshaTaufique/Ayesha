@@ -7,19 +7,19 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     
-    <!-- Internal CSS -->
+    <!-- Internal CSS for the planning page -->
     <style>
-        .planning-step {
+        .planning-section {
             background-color: #f4f9f9;
-            border: 1px solid #ccc;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 5px;
+            border-left: 5px solid #008080;
+            padding: 15px;
+            margin-bottom: 25px;
         }
     </style>
 </head>
 <body>
 
+    <!-- Navigation Bar -->
     <div class="nav-bar">
         <a href="index.html">Home & Reflections</a>
         <a href="coursework.html">Coursework Journey</a>
@@ -27,53 +27,68 @@
     </div>
 
     <div class="container">
-        <h1 id="top">Project Planning & Analysis Phase</h1>
+        <h1 id="top">Project Planning & Analysis Summary</h1>
 
-        <p class="intro-text">Before writing a single line of code, I completed a comprehensive planning and analysis phase for this final portfolio website. Here is the documentation of my design process.</p>
+        <p class="intro-text">Before beginning the development of this final portfolio website, I completed a comprehensive planning and analysis phase. Below is a summary of the website's goals, target audience, and the essential information the site provides.</p>
 
         <hr>
 
-        <h2>1. Site Map & Structure</h2>
-        <div class="planning-step">
-            <p>I planned a 3-page structure to ensure all coursework and reflections were thoroughly covered without overwhelming the user:</p>
+        <!-- Requirement 1: Goals -->
+        <h2>1. Website Goals</h2>
+        <div class="planning-section">
+            <p>The primary goal of this website is to serve as a comprehensive digital portfolio that showcases my learning journey throughout this Internet Course. Specifically, the site aims to:</p>
             <!-- Unordered List -->
             <ul>
-                <li><b>index.html (Home):</b> Welcome message, detailed favorite/least favorite topics, 3 new things learned, contact form, and multimedia.</li>
-                <li><b>coursework.html:</b> Deep dives into Modules 1-3, including the interactive image map and tables.</li>
-                <li><b>planning.html:</b> This page, detailing the project analysis.</li>
+                <li>Demonstrate my proficiency in hand-coding HTML and CSS using a basic text editor.</li>
+                <li>Present a detailed archive of my coursework across Modules 1 through 4.</li>
+                <li>Reflect on my favorite and least favorite topics to show critical thinking.</li>
+                <li>Identify new skills learned and how I plan to apply them moving forward.</li>
             </ul>
         </div>
 
-        <h2>2. Target Audience & Goals</h2>
-        <div class="planning-step">
-            <p>The primary audience for this website is my professor and classmates. The goal is to present my coursework clearly and demonstrate my proficiency in hand-coding HTML and CSS in a basic text editor.</p>
-        </div>
-
-        <h2>3. ADA Compliance & Design Choices</h2>
-        <div class="planning-step">
-            <p>To ensure the site is accessible to everyone (ADA compliance), I implemented the following:</p>
+        <!-- Requirement 2: Target Audience -->
+        <h2>2. Targeted Audience</h2>
+        <div class="planning-section">
+            <p>This website was designed with two primary audiences in mind:</p>
             <!-- Ordered List -->
             <ol>
-                <li><b>Alt Text:</b> Every image includes descriptive <code>alt</code> text.</li>
-                <li><b>Color Contrast:</b> I used a dark navy (#1b2a49) and teal (#008080) against a light off-white background (#f4f9f9) to ensure readability.</li>
-                <li><b>Font Choices:</b> I used 'Inter' for body text as it is a highly readable sans-serif font, and 'Playfair Display' for headings to give it a classic, academic feel.</li>
-                <li><b>Semantic HTML:</b> Used standard tags like `<nav>`, `<footer>`, and `<h1>` through `<h4>` to provide structure for screen readers.</li>
+                <li><b>My Professor:</b> To demonstrate my understanding of web design principles, ADA compliance, and the final assessment rubric requirements.</li>
+                <li><b>Classmates and Future Viewers:</b> To share my educational journey and provide a clear, easy-to-navigate portfolio of my technical skills.</li>
             </ol>
         </div>
 
-        <h2>4. Project Wireframe / Layout Plan</h2>
-        <div class="planning-step">
-            <p><b>Header:</b> Large H1 title centered on the page.</p>
-            <p><b>Navigation:</b> Fixed dark bar at the top with links (sticky positioning).</p>
-            <p><b>Main Content:</b> Divided into H2 sections with padding and margin to prevent clutter.</p>
-            <p><b>Footer:</b> Contact information, copyright, and external links.</p>
+        <!-- Requirement 3: Important Details/Information -->
+        <h2>3. Important Information Needed by the Audience</h2>
+        <div class="planning-section">
+            <p>To ensure the audience gets the most out of this site, the content was organized to prioritize the following details:</p>
+            <!-- Unordered List -->
+            <ul>
+                <li><b>Clear Navigation:</b> A consistent navigation bar across all three pages so the audience can easily find the Home, Coursework, and Planning sections.</li>
+                <li><b>Coursework Evidence:</b> Detailed summaries, tables, and multimedia (videos) for Modules 1-4 to prove my understanding of the course material.</li>
+                <li><b>Visual Proof:</b> Screenshots of quizzes and discussion forums to provide tangible evidence of my active participation.</li>
+                <li><b>Contact Information:</b> A functional contact form and a direct email link so the audience can easily reach me with questions or feedback.</li>
+            </ul>
         </div>
 
+        <!-- Optional Wireframe/Site Map -->
+        <h2>4. Website Structure (Site Map)</h2>
+        <div class="planning-section">
+            <p>To achieve these goals, the website is structured into three distinct, linked HTML pages:</p>
+            <ul>
+                <li><b>index.html (Home & Reflections):</b> The landing page featuring my favorite/least favorite topics, new skills, and the contact form.</li>
+                <li><b>coursework.html (Coursework Journey):</b> The deep dive into Modules 1-4, including the interactive image map, tables, and module artifacts.</li>
+                <li><b>planning.html:</b> This page, which documents the planning and analysis phase.</li>
+            </ul>
+        </div>
+
+        <hr>
+
         <p style="text-align: center; margin-top: 20px;">
-            <a href="#top">Back to Top</a>
+            <a href="#top">Back to Top</a> <!-- Target Link -->
         </p>
     </div>
 
+    <!-- Footer -->
     <footer>
         <p>Created by Earlie Marsh for the Final Practical Assessment.</p>
         <p><a href="mailto:emarsh@stu.ctcd.edu?subject=Planning%20Phase%20Feedback">Email Me</a></p>
