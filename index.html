@@ -2,14 +2,14 @@
 <!-- Declaration: HTML5 document -->
 <html lang="en">
 <head>
-    <title>Earlie Marsh - Home & Reflections</title>
+    <title>Earlie Marsh - Home & Reflections</title> <!-- Requirement: Page title -->
     <meta charset="UTF-8">
     <!-- External CSS Links (Google Fonts) -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <!-- External CSS File Link -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css"> <!-- Requirement: External CSS -->
     
-    <!-- Internal CSS -->
+    <!-- Requirement: Internal CSS -->
     <style>
         .intro-text {
             font-size: 18px;
@@ -22,20 +22,21 @@
 </head>
 <body>
 
-    <!-- Navigation Bar -->
+    <!-- Requirement: Navigation bar & Internal links -->
     <div class="nav-bar">
         <a href="index.html">Home & Reflections</a>
         <a href="coursework.html">Coursework Journey</a>
         <a href="planning.html">Project Planning</a>
-        <a href="#contact-section">Jump to Contact Form</a> <!-- Target Link -->
+        <a href="#contact-section">Jump to Contact Form</a> <!-- Requirement: Target links within the same page -->
     </div>
 
     <div class="container">
+        <!-- Requirement: Different size headings -->
         <h1 id="top">Course Journey Portfolio</h1>
         
         <p class="intro-text">Welcome to my final portfolio for the Internet Course. This website serves as a comprehensive showcase of my learning journey through Modules 1-4, highlighting my favorite concepts, new technical skills, and my project planning process.</p>
 
-        <hr> <!-- Horizontal Rule -->
+        <hr> <!-- Requirement: Horizontal rule -->
 
         <h2>My Favorite Topic</h2>
         <div class="favorite-box">
@@ -43,20 +44,20 @@
             <p>
                 My favorite topic in this course was learning about Near Field Communication (NFC) and emerging tech frontiers. Unlike visual camera scanning or broader Radio Frequency Identification (RFID) systems, NFC operates on a restricted, short-range wireless frequency requiring close proximity—typically 4 inches or less. It is fascinating how NFC tags use small, inexpensive, unpowered microchips that draw operational energy directly from a scanning device through magnetic induction. When you bring a smartphone near an NFC tag, the phone's magnetic field powers the chip and instantly transfers data without needing camera focus. Learning how this seamless, friction-free process enables secure "tap-and-pay" transactions and instant document sharing completely changed how I view everyday contactless technology.
             </p>
-            <p style="text-align: center; margin-top: 20px;">
-                <a href="https://electronics.howstuffworks.com/nfc-tag.htm">Read Article: What's an NFC Tag</a> <!-- External Link -->
+            <p style="text-align: center; margin-top: 20px;"> <!-- Requirement: Inline styles -->
+                <a href="https://electronics.howstuffworks.com/nfc-tag.htm">Read Article: What's an NFC Tag</a> <!-- Requirement: External links -->
             </p>
             <p>
                 Computer science requires looking past today's tech tools to evaluate the disruptive systems shaping future industries. Key areas transforming our society include machine learning models, autonomous vehicle pathfinding, uncrewed aerial vehicles (drones), automated manufacturing, and 3D printing. These systems solve complex computational problems but also introduce critical new privacy, cybersecurity, and systemic ethical vulnerabilities.
             </p>   
          
             <p style="text-align: center; margin-top: 20px;">
-                <a href="https://www.learnfree.org/series/the-now">Read Article: Emerging Technologies</a> <!-- External Link -->
+                <a href="https://www.learnfree.org/series/the-now">Read Article: Emerging Technologies</a> <!-- Requirement: External links -->
             </p>
         </div>
         
         <div style="text-align: center;">
-            <!-- Relative URL Image -->
+            <!-- Requirement: Images & ADA features such as alt text -->
             <img src="image_2.jpg" alt="Emerging Technologies" width="800">
             <p><i>Emerging Technologies.</i></p>
         </div>
@@ -66,7 +67,7 @@
         <h2>NFC Technology</h2>
         <p>One of the most helpful videos I used to understand NFC Technology in Depth</p>
         
-        <!-- Multimedia / Frame  -->
+        <!-- Requirement: Multimedia content & Frames -->
         <div style="text-align: center;">
             <iframe 
                 width="800" 
@@ -90,13 +91,13 @@
         </div>
 
         <div style="text-align: center;">
-            <!-- Relative URL Image -->
+            <!-- Requirement: Images & ADA features such as alt text -->
             <img src="image_1.jpg" alt="File Transfer Protocol" width="800">
             <p><i>File Transfer Protocol.</i></p>
         </div>
 
         <h2>Three New Things I Learned</h2>
-        <!-- Ordered List -->
+        <!-- Requirement: Ordered list -->
         <ol>
             <li><b>How DNS Translates the Web:</b> I learned that the Domain Name System acts as a decentralized global directory, translating human-readable Uniform Resource Locators (URLs) directly into machine-readable IP addresses.</li>
             <li><b>The Physics of NFC Technology:</b> I learned exactly how smartphones use magnetic fields to power unpowered microchips in NFC tags, allowing for friction-free data transfer without requiring camera focus like QR codes.</li>
@@ -104,21 +105,75 @@
         </ol>
 
         <div style="text-align: center;">
-            <!-- Relative URL Image -->
+            <!-- Requirement: Images & ADA features such as alt text -->
             <img src="image_3.jpg" alt="Three New Things I Learned" width="800">
             <p><i>Three New Things I Learned.</i></p>
         </div>
 
         <h2>Continue to Use</h2>
         <p>
-            Moving forward, I want to continue leveraging cloud technology because my coursework in the GCFLearnFree Understanding the Cloud Module revealed how practical and indispensable remote infrastructure truly is. Rather than being an abstract concept, the cloud is powered by physical, high-capacity server warehouses, "someone else's computer" that free us from the limitations of local hard drives. By utilizing consumer storage ecosystems like Google Drive, Microsoft OneDrive, Apple iCloud, and Dropbox, I can securely back up files and access digital assets seamlessly across any device in the world. Furthermore, cloud-native productivity suites such as Google Docs and Microsoft Office 365 allow me to build documents, spreadsheets, and presentations directly in a web browser without installing local software, enabling instant, real-time collaboration with others. Continuing to use these cloud tools empowers me to work more efficiently, stay connected from anywhere, and build projects with greater flexibility and speed.
+            Moving forward, I want to continue leveraging cloud technology because my coursework in the GCFLearnFree Understanding the Cloud Module revealed how practical and indispensable remote infrastructure truly is. Rather than being an abstract concept, the cloud is powered by physical, high-capacity server warehouses, "someone else's computer" that free us from the limitations of local hard drives.
         </p>
-      
+        
+        <!-- Requirement: Unordered list -->
+        <ul>
+            <li><b>Google Drive:</b> For secure file backups across devices.</li>
+            <li><b>Microsoft OneDrive:</b> For real-time collaborative document editing.</li>
+            <li><b>Dropbox:</b> For sharing large digital assets effortlessly.</li>
+        </ul>
+
+        <hr>
+
+        <!-- Requirement: Table without borders -->
+        <h3>My Preferred Cloud Tools</h3>
+        <table class="no-border-table">
+            <tr>
+                <td><b>Tool Name</b></td>
+                <td><b>Primary Use</b></td>
+            </tr>
+            <tr>
+                <td>Google Docs</td>
+                <td>Writing and drafting coursework.</td>
+            </tr>
+            <tr>
+                <td>OneDrive</td>
+                <td>Storing academic portfolios.</td>
+            </tr>
+        </table>
+
+        <br>
+
+        <!-- Requirement: Table with borders and captions -->
+        <h3>Course Completion Status</h3>
+        <table class="bordered-table">
+            <caption>Modules Completed This Semester</caption>
+            <tr>
+                <th>Module</th>
+                <th>Topic</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>Module 1</td>
+                <td>Internet Fundamentals</td>
+                <td>Completed</td>
+            </tr>
+            <tr>
+                <td>Module 2</td>
+                <td>Email & Cloud</td>
+                <td>Completed</td>
+            </tr>
+            <tr>
+                <td>Module 3</td>
+                <td>Emerging Tech</td>
+                <td>Completed</td>
+            </tr>
+        </table>
+
         <hr>
         
         <h2>Cloud</h2>
         
-        <!-- Multimedia / Frame -->
+        <!-- Requirement: Multimedia content & Frames -->
         <div style="text-align: center;">
             <iframe 
                 width="800" 
@@ -132,11 +187,26 @@
         </div>
         
         <hr>
+        
+        <!-- Requirement: Image map -->
+        <h2>Navigate My Journey</h2>
+        <p style="text-align: center;">Click on the different colored sections below to jump to different parts of my portfolio.</p>
+        <div style="text-align: center;">
+            <!-- Using a placeholder image for the map to ensure it works instantly -->
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=800&auto=format&fit=crop" alt="Navigation Map" usemap="#portfolioMap" width="800" style="max-width: 100%; height: auto; border-radius: 8px;">
+            <map name="portfolioMap">
+                <area shape="rect" coords="0,0,266,400" href="#contact-section" alt="Contact Me">
+                <area shape="rect" coords="267,0,533,400" href="coursework.html" alt="Coursework Page">
+                <area shape="rect" coords="534,0,800,400" href="planning.html" alt="Planning Page">
+            </map>
+        </div>
+
+        <hr>
 
         <h2 id="contact-section">Contact Me</h2>
-        <p style="text-align: center;">Have any questions about my portfolio? Send me a message below!</p> <!-- Inline Style -->
+        <p style="text-align: center;">Have any questions about my portfolio? Send me a message below!</p> <!-- Requirement: Inline styles -->
         
-        <!-- Form  -->
+        <!-- Requirement: Form -->
         <div class="contact-form">
             <form action="#" method="POST">
                 <label for="name">Full Name:</label>
@@ -160,16 +230,16 @@
         </div>
 
         <p style="text-align: center; margin-top: 30px;">
-            <!-- Email Link with Subject Line -->
+            <!-- Requirement: Email contact link with a subject line -->
             Or email me directly at: <a href="mailto:emarsh@stu.ctcd.edu?subject=Final%20Portfolio%20Inquiry">emarsh@stu.ctcd.edu</a>
         </p>
 
         <p style="text-align: center; margin-top: 20px;">
-            <a href="#top">Back to Top</a> <!-- Target Link -->
+            <a href="#top">Back to Top</a> <!-- Requirement: Target links within the same page -->
         </p>
     </div>
 
-    <!-- Footer -->
+    <!-- Requirement: Footer -->
     <footer>
         <p>Created by Earlie Marsh for the Final Practical Assessment.</p>
         <p><a href="https://sites.google.com/view/earliemarsh-module1-3portfolio" target="_blank">View my Module 1-3 Portfolio</a></p>
